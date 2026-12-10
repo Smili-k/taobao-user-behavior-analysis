@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+原始数据/
+全量准备/
+分桶试跑/
+全量分桶/
+UserBehavior*.csv
+bucket_*.csv
+item_category_map.csv
+~$*
